@@ -1,0 +1,11 @@
+grid_width = input("Grid width(columns): ")
+grid_height = input("Grid height(rows): ")
+amplitude = input("Amplitude: ")
+frequency = input("Frequency: ")
+damping = input("Damping: ")
+
+grid_width = int(grid_width)
+grid_height = int(grid_height)
+amplitude = float(amplitude)
+frequency = float(frequency)
+damping = float(damping)
